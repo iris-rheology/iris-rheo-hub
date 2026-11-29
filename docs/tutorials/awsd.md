@@ -2,7 +2,7 @@
 
 TUTORIAL; **Go All the Way on a Single Day (AWSD)**
 
-The AWSD philosophy encourages users to treat rheological measurements as a complete scientific workflow. The experiment should not end when the rheometer finishes collecting data. The greatest value comes from immediately combining the measurements with quantitative analysis, clear visualization, and scientific interpretation while the experiment is still fresh in mind. Ideally, all these calculations and evaluations are taken in real time. edit test here!!!!
+The AWSD philosophy encourages users to treat rheological measurements as a complete scientific workflow. The experiment should not end when the rheometer finishes collecting data. The greatest value comes from immediately combining the measurements with quantitative analysis, clear visualization, and scientific interpretation while the experiment is still fresh in mind. Ideally, all these calculations and evaluations are taken in real time.
 
 The AWSD method consists of three integrated parts:
 
