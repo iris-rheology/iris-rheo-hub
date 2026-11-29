@@ -2,7 +2,8 @@
 site_name = "IRIS Rheology Studio"
 site_description = "IRIS Rheo-Hub: the interactive graphics platform with rheology intelligence."
 site_author = "IRIS Rheology Studio LLC"
-site_url = "https://www.iris-rheo-hub.com/"
+# Temporary GitHub Pages address; change to "https://www.iris-rheo-hub.com/" when the domain moves.
+site_url = "https://iris-rheology.github.io/iris-rheo-hub/"
 copyright = "Copyright &copy; 2026 IRIS Rheology Studio LLC"
 
 # Site menu. Each top-level group becomes a tab; to add a page, create the .md file and list it here.
