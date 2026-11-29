@@ -1,0 +1,108 @@
+[project]
+site_name = "IRIS Rheology Studio"
+site_description = "IRIS Rheo-Hub: the interactive graphics platform with rheology intelligence."
+site_author = "IRIS Rheology Studio LLC"
+site_url = "https://www.iris-rheo-hub.com/"
+copyright = "Copyright &copy; 2026 IRIS Rheology Studio LLC"
+
+# Site menu. Each top-level group becomes a tab; to add a page, create the .md file and list it here.
+nav = [
+  { "Home" = "index.md" },
+  { "About" = [
+    "about/index.md",
+    "about/purpose.md",
+    "about/contact.md",
+  ] },
+  { "Software" = [
+    "software/functions.md",
+    "software/models.md",
+    "software/getting-started.md",
+    "software/licenses.md",
+    "software/agreements.md",
+    "software/faq.md",
+  ] },
+  { "Tutorials" = [
+    "tutorials/index.md",
+    "tutorials/basics.md",
+    "tutorials/graph-layout.md",
+    "tutorials/time-temperature.md",
+    "tutorials/heating-scan.md",
+    "tutorials/icon-support.md",
+    "tutorials/curing.md",
+    "tutorials/viscosity.md",
+    "tutorials/spectrum.md",
+    "tutorials/awsd.md",
+  ] },
+  { "Applications" = [
+    "applications/extrusion.md",
+    "applications/3d-printing.md",
+    "applications/bitumen.md",
+    "applications/stretching.md",
+  ] },
+]
+
+extra_css = ["stylesheets/extra.css"]
+
+[project.theme]
+language = "en"
+favicon = "images/iris-flower.png"
+features = [
+  "content.tooltips",
+  "content.footnote.tooltips",
+  "navigation.tabs",
+  "navigation.sections",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.footer",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[project.theme.icon]
+logo = "lucide/flower-2"
+
+[project.theme.font]
+text = "Inter"
+
+# Light mode only (no dark-mode toggle).
+[project.theme.palette]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+
+[project.extra]
+generator = false  # hide "Made with Zensical" in the footer
+
+[[project.extra.social]]
+icon = "fontawesome/brands/youtube"
+link = "https://www.youtube.com/playlist?list=PL-lPlukdqhLIpGz_l7TqFXEbfHHpolTn6"
+name = "Rheology lectures on YouTube"
+
+[[project.extra.social]]
+icon = "fontawesome/solid/envelope"
+link = "mailto:RHEOLOGY1@proton.me"
+name = "Email us"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.keys = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences = {}
+pymdownx.tilde = {}

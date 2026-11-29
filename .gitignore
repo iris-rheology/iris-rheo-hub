@@ -1,0 +1,10 @@
+# Build output (GitHub Actions rebuilds it on every push)
+site/
+.cache/
+
+# Python environment
+.venv/
+__pycache__/
+
+# macOS
+.DS_Store

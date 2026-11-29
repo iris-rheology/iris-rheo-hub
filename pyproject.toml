@@ -1,0 +1,8 @@
+[project]
+name = "iris-rheo-hub"
+version = "0.1.0"
+description = "Website for IRIS Rheology Studio, built with Zensical"
+requires-python = ">=3.13"
+dependencies = [
+    "zensical==0.1.3",
+]
